@@ -18,3 +18,7 @@ to the raw evidence, and missing artifacts are treated as unverified rather than
 - data/: sample evidence (non-sensitive)
 - dashboard/: Streamlit app
 - tests/: test cases and results
+
+## Pilot proof of concept (A5)
+See [docs/PILOT_README.md](docs/PILOT_README.md): code in src/pilot/, data in data/pilot/, ground-truth scripts in scripts/ground_truth/.
+
