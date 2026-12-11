@@ -1,0 +1,2 @@
+program,prefetch_time_utc,security_time_utc,prefetch_file,prefetch_timestamp_fields,prefetch_directory,security_process_path,security_event_id,security_record_id,time_difference_seconds,name_match,time_match,path_match,confidence,validation_status
+CHARMAP.EXE,2026-12-11T11:44:38+00:00,2026-12-11T11:44:38.476280+00:00,CHARMAP.EXE-6EEA2889.pf,Last Time Executed,/WINDOWS/SYSTEM32,C:\Windows\System32\charmap.exe,4688,399148,0.476,True,True,True,Unverified,Candidate - further validation required

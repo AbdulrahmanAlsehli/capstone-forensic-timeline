@@ -1,0 +1,9 @@
+timestamp_utc,Id,ProviderName,RecordId,Message,sha256
+2026-12-11T11:44:38.417287Z,4688,Microsoft-Windows-Security-Auditing,399147,New Process Name:	C:\Windows\System32\smartscreen.exe,a9d943e3418b27d647badfef4e3ce46d834e51e2fa6fdb67f94e82443475f34f
+2026-12-11T11:44:38.476280Z,4688,Microsoft-Windows-Security-Auditing,399148,New Process Name:	C:\Windows\System32\charmap.exe,a9d943e3418b27d647badfef4e3ce46d834e51e2fa6fdb67f94e82443475f34f
+2026-12-11T11:44:58.553619Z,4688,Microsoft-Windows-Security-Auditing,399149,New Process Name:	C:\Windows\System32\wevtutil.exe,a9d943e3418b27d647badfef4e3ce46d834e51e2fa6fdb67f94e82443475f34f
+2026-12-11T11:44:58.779109Z,4688,Microsoft-Windows-Security-Auditing,399150,New Process Name:	C:\Windows\System32\charmap.exe,a9d943e3418b27d647badfef4e3ce46d834e51e2fa6fdb67f94e82443475f34f
+2026-12-11T11:45:13.862024Z,4688,Microsoft-Windows-Security-Auditing,399151,New Process Name:	C:\Windows\System32\charmap.exe,a9d943e3418b27d647badfef4e3ce46d834e51e2fa6fdb67f94e82443475f34f
+2026-12-11T11:45:28.963918Z,4688,Microsoft-Windows-Security-Auditing,399152,New Process Name:	C:\Windows\System32\charmap.exe,a9d943e3418b27d647badfef4e3ce46d834e51e2fa6fdb67f94e82443475f34f
+2026-12-11T11:45:44.058975Z,4688,Microsoft-Windows-Security-Auditing,399153,New Process Name:	C:\Windows\System32\charmap.exe,a9d943e3418b27d647badfef4e3ce46d834e51e2fa6fdb67f94e82443475f34f
+2026-12-11T11:45:59.130096Z,4688,Microsoft-Windows-Security-Auditing,399154,New Process Name:	C:\Windows\System32\charmap.exe,a9d943e3418b27d647badfef4e3ce46d834e51e2fa6fdb67f94e82443475f34f

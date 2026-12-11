@@ -1,0 +1,5 @@
+timestamp_utc,Id,ProviderName,RecordId,Message,sha256
+2026-12-11T11:45:44.058975Z,4688,Microsoft-Windows-Security-Auditing,399153,New Process Name:	C:\Windows\System32\charmap.exe,8ee51c7a5fc73047077aa9eb0acf4b087f03fe7104d9cc46bccb467298673907
+2026-12-11T11:45:59.130096Z,4688,Microsoft-Windows-Security-Auditing,399154,New Process Name:	C:\Windows\System32\charmap.exe,8ee51c7a5fc73047077aa9eb0acf4b087f03fe7104d9cc46bccb467298673907
+2026-12-11T11:46:29.226103Z,4688,Microsoft-Windows-Security-Auditing,399155,New Process Name:	C:\Windows\System32\wevtutil.exe,8ee51c7a5fc73047077aa9eb0acf4b087f03fe7104d9cc46bccb467298673907
+2026-12-11T11:46:29.450289Z,4688,Microsoft-Windows-Security-Auditing,399156,New Process Name:	C:\Windows\System32\charmap.exe,8ee51c7a5fc73047077aa9eb0acf4b087f03fe7104d9cc46bccb467298673907

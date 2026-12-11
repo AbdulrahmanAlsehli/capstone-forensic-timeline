@@ -1,0 +1,2 @@
+timestamp_utc,evidence_file,program,program_path,evidence_type,source_dataset,timestamp_fields,reference_count,sha256
+2026-12-11T10:14:02+00:00,CHARMAP.EXE-6EEA2889.pf,CHARMAP.EXE,/WINDOWS/SYSTEM32,Prefetch,S001,Last Time Executed,1,d4812b6788a3f7101a87929c4349bb82c3769798dd0d0a2c858124480087db93

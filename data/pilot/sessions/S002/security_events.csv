@@ -1,0 +1,3 @@
+timestamp_utc,Id,ProviderName,RecordId,Message,sha256
+2026-12-11T11:44:38.417287Z,4688,Microsoft-Windows-Security-Auditing,399147,New Process Name:	C:\Windows\System32\smartscreen.exe,302195a880bf39d0c0fd2e17222ed604b940c54a646b67e371e98750966bb287
+2026-12-11T11:44:38.476280Z,4688,Microsoft-Windows-Security-Auditing,399148,New Process Name:	C:\Windows\System32\charmap.exe,302195a880bf39d0c0fd2e17222ed604b940c54a646b67e371e98750966bb287
