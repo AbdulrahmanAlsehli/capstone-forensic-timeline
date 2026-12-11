@@ -1,0 +1,13 @@
+# Expected output (Python 3.15.2, pandas 3.1.1 on the test laptop; same numbers with pandas 3.0.5)
+
+$ python src/pilot/poc_pipeline.py --input data/pilot/sessions/S002 --out out/S002
+label
+Insufficient Evidence    1
+High                     1
+decisions -> /tmp/outS002/phase1_decisions.csv ; timeline rows: 4
+
+$ python src/pilot/score_pilot.py --gt data/pilot/ground_truth.csv --sessions data/pilot/sessions --out out/pilot_results.csv
+                                             system  negative_false_links  TP  FP  FN  precision  recall  F1  false_resolution_rate  decision_coverage
+                                                 B0                     0   8   0   0        1.0    1.00 1.0                    0.0              0.889
+                                            P1-High                     0   2   0   6        1.0    0.25 0.4                    0.0              1.000
+P1-candidate-set (flags ambiguity, asserts nothing)                     0   8  23   0        NaN    1.00 NaN                    0.0              1.000
