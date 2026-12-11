@@ -8,7 +8,7 @@
 True pair for a 'launch' action = (Prefetch obs of that program nearest to start_utc, within 30 s,
   Security 4688 of that program nearest to start_utc, within 5 s). Only events inside the session
   window are scored. If the session cleared the Security log, no Security record is expected.
-Systems: B0 (every B0 link asserted), Phase I-High (only High asserted), Phase I-High+Medium.
+Systems: Plaso-sessionize (existing tool; every same-session, same-program pair counted as a link), B0 (every B0 link asserted), Phase I-High (only High asserted), Phase I-High+Medium.
 Metrics: precision, recall, F1 over asserted links; false links; false-resolution rate on
   sessions with no true Security record; decision coverage = share of Prefetch observations that
   receive an explicit decision (a link or 'Insufficient Evidence').
@@ -30,7 +30,7 @@ def main():
     a = ap.parse_args()
     gt = pd.read_csv(a.gt); gt["t"] = utc(gt["start_utc"])
     rows, per = [], []
-    tot = {k: dict(neg=0, tp=0, fp=0, fn=0, nolink_fp=0, nolink_n=0, dec=0, obs=0) for k in ("B0", "P1-High", "P1-High+Medium")}
+    tot = {k: dict(neg=0, tp=0, fp=0, fn=0, nolink_fp=0, nolink_n=0, dec=0, obs=0) for k in ("Plaso-sessionize", "B0", "P1-High", "P1-High+Medium")}
     for sid, g in gt.groupby("session_id"):
         d = os.path.join(a.sessions, sid)
         if not os.path.isdir(d):
@@ -69,7 +69,12 @@ def main():
         def links(labels): 
             x = p1[p1["label"].isin(labels)]
             return {(r.k, str(r.security_record_id).replace(".0", "")) for r in x.itertuples()}
-        systems = {"B0": (b0_links, {l[0] for l in b0_links}),
+        pl_path = os.path.join(d, "plaso_links.csv")
+        pl = pd.read_csv(pl_path) if os.path.exists(pl_path) else pd.DataFrame(columns=["prefetch_file", "prefetch_time_utc", "security_record_id"])
+        pl_links = {(key(r.prefetch_file, r.prefetch_time_utc), str(r.security_record_id)) for r in pl.itertuples()
+                    if key(r.prefetch_file, r.prefetch_time_utc) in pf_keys}
+        systems = {"Plaso-sessionize": (pl_links, {l[0] for l in pl_links}),
+                   "B0": (b0_links, {l[0] for l in b0_links}),
                    "P1-High": (links(["High"]), {k for k in p1["k"]}),
                    "P1-High+Medium": (links(["High", "Medium"]), {k for k in p1["k"]})}
         neg = {str(x).upper() for x in g.loc[g["event_type"] == "not_launched", "program"]}

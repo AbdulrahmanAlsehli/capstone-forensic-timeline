@@ -7,7 +7,15 @@ High                     1
 decisions -> /tmp/outS002/phase1_decisions.csv ; timeline rows: 4
 
 $ python src/pilot/score_pilot.py --gt data/pilot/ground_truth.csv --sessions data/pilot/sessions --out out/pilot_results.csv
-                                             system  negative_false_links  TP  FP  FN  precision  recall  F1  false_resolution_rate  decision_coverage
-                                                 B0                     0   8   0   0        1.0    1.00 1.0                    0.0              0.889
-                                            P1-High                     0   2   0   6        1.0    0.25 0.4                    0.0              1.000
-P1-candidate-set (flags ambiguity, asserts nothing)                     0   8  23   0        NaN    1.00 NaN                    0.0              1.000
+                                             system  negative_false_links  TP  FP  FN  precision  recall    F1  false_resolution_rate  decision_coverage
+                                   Plaso-sessionize                     0   8  27   0      0.229    1.00 0.372                    0.0              0.889
+                                                 B0                     0   8   0   0      1.000    1.00 1.000                    0.0              0.889
+                                            P1-High                     0   2   0   6      1.000    0.25 0.400                    0.0              1.000
+P1-candidate-set (flags ambiguity, asserts nothing)                     0   8  23   0        NaN    1.00   NaN                    0.0              1.000
+
+$ python scripts/mismatch_test.py
+change,b0_links,phase1_label,phase1_security_record
+control,1,High,399148
+time_plus_90s,0,Insufficient Evidence,
+name_mismatch,0,Insufficient Evidence,
+path_mismatch,0,Insufficient Evidence,
